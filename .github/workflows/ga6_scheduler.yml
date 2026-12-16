@@ -24,6 +24,7 @@ jobs:
           GA6_STORAGE_STATE: ${{ secrets.GA6_STORAGE_STATE }}
           GA6_URL: ${{ secrets.GA6_URL }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_BASE_URL: ${{ secrets.OPENAI_BASE_URL }}
           GH_PAT: ${{ secrets.GH_PAT }}
           PUBLIC_REPO: ${{ secrets.PUBLIC_REPO }}
         run: |
