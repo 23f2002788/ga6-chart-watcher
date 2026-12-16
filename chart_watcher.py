@@ -19,7 +19,7 @@ PUBLIC_REPO = os.environ["PUBLIC_REPO"]
 GH_PAT = os.environ["GH_PAT"]
 LLM_BASE_URL = os.getenv("OPENAI_BASE_URL", "https://aipipe.org/openai/v1")
 LLM_API_KEY = os.environ["OPENAI_API_KEY"]
-LLM_MODEL = "gpt-4o-mini"
+LLM_MODEL = "gemini-3.5-flash-lite"
 
 POLL_SECONDS = 25
 MAX_RUNTIME_SECONDS = 5 * 3600  # 5 hours (safely under 6h GitHub Actions limit)
